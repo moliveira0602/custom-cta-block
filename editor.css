@@ -1,0 +1,9 @@
+.cta-block {
+    border: 2px dashed #007cba;
+    padding: 20px;
+    background: #f0f8ff;
+}
+
+.wp-block-customblocks-cta {
+    background: transparent;
+}
